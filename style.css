@@ -703,7 +703,7 @@ strong { color: var(--accent); font-weight: 600; }
 .wi-img-wrap { width: 100%; height: 100%; position: relative; overflow: hidden; }
 /* On mobile, image just fills naturally */
 .wi-img-wrap img {
-  width: 100%; height: 100%; object-fit: cover;
+  width: 100%; height: 100%; object-fit: cover; object-position: top center;
   transition: transform .7s var(--ease);
   min-height: 220px;
 }
