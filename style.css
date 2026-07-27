@@ -763,13 +763,9 @@ strong { color: var(--accent); font-weight: 600; }
 
 .contact-grid {
   display: flex; flex-direction: column; gap: 40px;
+  max-width: 680px; margin: 0 auto;
 }
-@media (min-width: 768px) {
-  .contact-grid { flex-direction: row; gap: 56px; align-items: flex-start; }
-  .contact-left { flex: 1; }
-  .contact-form { flex: 1.2; }
-}
-
+.contact-left { text-align: center; }
 .contact-left .section-h2 { margin-bottom: 12px; }
 .contact-left > p { color: var(--text2); margin-bottom: 28px; line-height: 1.8; font-size: .95rem; }
 
